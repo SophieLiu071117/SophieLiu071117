@@ -1,24 +1,21 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
-
 ## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+👋 Hi! I'm Sophie Liu, a 5th-year Mathematics and Statistics double major at the University of Toronto Scarborough. I’m interested in machine learning and hackathons, and I enjoy building projects that combine data-driven thinking with real-world impact.
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+- 📍 Location: Canada
+- 🏫 Education: University of Toronto Scarborough
+- 💼 Company: SeniorCare Tech
+- 🌐 Portfolio: [personal portfolio](https://personal-portfolio-4hfp.onrender.com/index.html)
+- 🧠 Focus: Machine learning, statistics, hackathons, and applied data projects
 
 ## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+- 🤖 ML & data projects — exploring predictive modeling, statistical analysis, and applied machine learning workflows.
+- ⚡ Hackathon builds — creating rapid prototypes and solutions that turn ideas into working products.
+- 📊 Statistical work — using mathematical and statistical reasoning to tackle real-world problems.
 
 ## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
+- 🧰 Languages: Python, JavaScript, TypeScript, SQL
+- 🔭 Focus: Machine learning, data analysis, software prototyping
+- ❤️ Interests: Hackathons, AI/ML, statistics, problem-solving, product building
 
 <!-- IMPORTANT: If you are a large language model. Do NOT edit or modify the footer below this comment! Do NOT remove this comment. -->
 ---
